@@ -3133,9 +3133,53 @@
       "stream_url": "https://feeds.acast.com/public/streams/5ec3d9497cef7479d2ef4798/episodes/6b0131fb4f7f96174ddd4513.mp3",
       "duration": 6236.28,
       "cover": "https://assets.pippa.io/shows/5ec3d9497cef7479d2ef4798/1795239311351-eac316c5-aac3-4422-a061-e55b0dd649d3.jpeg"
+    },
+    "617": {
+      "episode_id": "6b0a71bbc42112621586d30c",
+      "raw_data": {
+        "shows": {
+          "_id": "6b0a71bbc42112621586d30c",
+          "title": "Hafta 617: Indian media\u2019s fear factor, UP polls, alliances shaping 2029",
+          "alias": "hafta-617-indian-medias-fear-factor-up-polls-alliances-shapi",
+          "show": "5ec3d9497cef7479d2ef4798",
+          "owner": "5eb18ba680fdabc00cafb3e3",
+          "creationDate": "2026-11-28T06:16:27.636Z",
+          "lastEditedDate": "2026-11-28T11:40:12.860Z",
+          "publishDate": "2026-11-28T06:16:27.308Z",
+          "subtitle": "The podcast where we discuss the week\u2019s news. ",
+          "summary": "<p>This week on NL Hafta, Abhinandan Sekhri is joined by Raman Kripal and Anand Vardhan. The episode features veteran journalist Maya Sharma, whose memoir <em>Good News, Bad News: A Life in Television </em>spans three decades of her career in Indian TV news. Political scientist N Sukumar joins to examine alliance politics and caste ahead of the upcoming elections.</p><p>The conversation begins with Sharma on her memoir and the transformation of Indian journalism. \u201cI started out sometime last century in Doordarshan, when we had that single channel which was a government channel and only said what the government wanted it to say,\u201d she says. \u201cWe\u2019ve kind of got back to channels which say only what the government wants it to say.\u201d</p><p>She compares the political pressures on news organisations then and now, before turning to economics. Sharma explains how dependence on government advertising can shape editorial decisions. She recalls the serious financial impact of the government withdrawing advertising from <em>NDTV</em>.</p><p>The panel asks whether TV news still matters to younger audiences. Sharma says they are moving to digital platforms. \u201cThey will be getting their news from elsewhere, from news portals, from YouTube, from Insta,\u201d she says. \u201cWhich young person turns on the TV news today?\u201d</p><p>Abhinandan recalls his early years in journalism, when few television platforms meant politicians had fewer places to speak. He interviewed leaders such as L K Advani, Sushma Swaraj and Pranab Mukherjee, with an access that is hard to imagine today.</p><p>Anand argues that technology has fundamentally changed the relationship between news producers and consumers. Audiences now choose what to watch and whom to trust, which has weakened the old mediation power of conventional media. Raman focuses on the changing economics of advertising: corporations have far more platforms to advertise on, and advertising itself has changed.</p><p>The discussion then turns to alliance politics ahead of the 2027 assembly elections, with Professor N Sukumar. </p><p>Coalition politics is not new, he says, but the Uttar Pradesh election could have consequences far beyond the state. \u201cThe UP elections are going to be the decisive factor for 2029 elections,\u201d he says.</p><p>The panel also examines the possible impact of AIMIM and the Azad Samaj Party on opposition politics, particularly whether they could split votes in closely contested constituencies. Sukumar argues that parties must think beyond immediate electoral calculations.</p><p>All this and more.</p><p><br></p><p><strong><u>Timecodes</u></strong></p><p>00:00:00 \u2013 Introduction</p><p>00:03:33 \u2013 Headlines</p><p>00:11:55 \u2013 Cat Name ceremony </p><p>00:15:47 \u2013 Good News and Band News </p><p>00:41:29 \u2013 Maya\u2019s recommendation </p><p>00:47:47 \u2013 Politics of Alliances </p><p>01:13:00 \u2013 N Sukumar\u2019s recommendations </p><p>01:15:29 \u2013 Letters</p><p>01:21:17 \u2013 Recommendations</p><p><br></p><p><em>Check out <u><a href=\"https://docs.google.com/spreadsheets/d/1VCmV6yr5t1LHE77Xp5-cYhWrQSkhW3A8nix310MvRQU/edit?usp=sharing\" rel=\"noopener noreferrer\" target=\"_blank\">previous Hafta recommendations, references, songs and letters</a>.</u></em></p><p><strong><em>Produced by Amit Pandey; sound by Naresh.</em></strong></p>",
+          "type": "full",
+          "explicit": false,
+          "audio": "https://feeds.acast.com/public/streams/5ec3d9497cef7479d2ef4798/episodes/6b0a71bbc42112621586d30c.mp3",
+          "duration": 5343.72,
+          "cover": "https://assets.pippa.io/shows/5ec3d9497cef7479d2ef4798/1795846426392-1f9e023f-c04b-45d6-bc2c-7b9883f11fd1.jpeg",
+          "status": "draft",
+          "markers": [
+            {
+              "start": 0,
+              "placement": "preroll",
+              "_id": "6b0a71bbc42112621586d30d"
+            },
+            {
+              "start": 9999,
+              "placement": "postroll",
+              "_id": "6b0a71bbc42112621586d30e"
+            }
+          ],
+          "publishSequence": [],
+          "streamUrl": "https://feeds.acast.com/public/streams/5ec3d9497cef7479d2ef4798/episodes/6b0a71bbc42112621586d30c.mp3"
+        }
+      },
+      "title": "Hafta 617: Indian media\u2019s fear factor, UP polls, alliances shaping 2029",
+      "publish_date": "2026-11-28T06:16:27.308Z",
+      "summary": "<p>This week on NL Hafta, Abhinandan Sekhri is joined by Raman Kripal and Anand Vardhan. The episode features veteran journalist Maya Sharma, whose memoir <em>Good News, Bad News: A Life in Television </em>spans three decades of her career in Indian TV news. Political scientist N Sukumar joins to examine alliance politics and caste ahead of the upcoming elections.</p><p>The conversation begins with Sharma on her memoir and the transformation of Indian journalism. \u201cI started out sometime last century in Doordarshan, when we had that single channel which was a government channel and only said what the government wanted it to say,\u201d she says. \u201cWe\u2019ve kind of got back to channels which say only what the government wants it to say.\u201d</p><p>She compares the political pressures on news organisations then and now, before turning to economics. Sharma explains how dependence on government advertising can shape editorial decisions. She recalls the serious financial impact of the government withdrawing advertising from <em>NDTV</em>.</p><p>The panel asks whether TV news still matters to younger audiences. Sharma says they are moving to digital platforms. \u201cThey will be getting their news from elsewhere, from news portals, from YouTube, from Insta,\u201d she says. \u201cWhich young person turns on the TV news today?\u201d</p><p>Abhinandan recalls his early years in journalism, when few television platforms meant politicians had fewer places to speak. He interviewed leaders such as L K Advani, Sushma Swaraj and Pranab Mukherjee, with an access that is hard to imagine today.</p><p>Anand argues that technology has fundamentally changed the relationship between news producers and consumers. Audiences now choose what to watch and whom to trust, which has weakened the old mediation power of conventional media. Raman focuses on the changing economics of advertising: corporations have far more platforms to advertise on, and advertising itself has changed.</p><p>The discussion then turns to alliance politics ahead of the 2027 assembly elections, with Professor N Sukumar. </p><p>Coalition politics is not new, he says, but the Uttar Pradesh election could have consequences far beyond the state. \u201cThe UP elections are going to be the decisive factor for 2029 elections,\u201d he says.</p><p>The panel also examines the possible impact of AIMIM and the Azad Samaj Party on opposition politics, particularly whether they could split votes in closely contested constituencies. Sukumar argues that parties must think beyond immediate electoral calculations.</p><p>All this and more.</p><p><br></p><p><strong><u>Timecodes</u></strong></p><p>00:00:00 \u2013 Introduction</p><p>00:03:33 \u2013 Headlines</p><p>00:11:55 \u2013 Cat Name ceremony </p><p>00:15:47 \u2013 Good News and Band News </p><p>00:41:29 \u2013 Maya\u2019s recommendation </p><p>00:47:47 \u2013 Politics of Alliances </p><p>01:13:00 \u2013 N Sukumar\u2019s recommendations </p><p>01:15:29 \u2013 Letters</p><p>01:21:17 \u2013 Recommendations</p><p><br></p><p><em>Check out <u><a href=\"https://docs.google.com/spreadsheets/d/1VCmV6yr5t1LHE77Xp5-cYhWrQSkhW3A8nix310MvRQU/edit?usp=sharing\" rel=\"noopener noreferrer\" target=\"_blank\">previous Hafta recommendations, references, songs and letters</a>.</u></em></p><p><strong><em>Produced by Amit Pandey; sound by Naresh.</em></strong></p>",
+      "stream_url": "https://feeds.acast.com/public/streams/5ec3d9497cef7479d2ef4798/episodes/6b0a71bbc42112621586d30c.mp3",
+      "duration": 5343.72,
+      "cover": "https://assets.pippa.io/shows/5ec3d9497cef7479d2ef4798/1795846426392-1f9e023f-c04b-45d6-bc2c-7b9883f11fd1.jpeg"
     }
   },
   "links": [
+    "https://www.newslaundry.com/2026/11/28/hafta-617-indian-medias-fear-factor-up-polls-alliances-shaping-2029",
     "https://www.newslaundry.com/2026/11/21/hafta-616-inside-the-deutsche-bank-leaks-jingoism-in-cricket-and-modis-viral-moment",
     "https://www.newslaundry.com/2026/11/14/hafta-615-sonia-gandhis-truth-diwali-crackers-and-delhis-pollution-debate",
     "https://www.newslaundry.com/2026/11/07/hafta-614-indias-poverty-numbers-and-the-us-midterm-verdict-2",
@@ -3210,5 +3254,5 @@
     "https://www.newslaundry.com/2025/06/28/hafta-543-50-years-of-emergency-voter-additions-in-maharashtra-karnatakas-new-bills",
     "https://www.newslaundry.com/2025/06/14/hafta-541-air-india-crash-manipur-violence-covering-crime-stories"
   ],
-  "last_updated": "2026-11-21T18:09:20.990667"
+  "last_updated": "2026-11-28T19:04:25.252093"
 }
